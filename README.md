@@ -37,3 +37,11 @@ MIT License — see [LICENSE](./LICENSE) for details.
 ---
 
 Built by [Stratos](https://stratosapp.dev) — Native Swift macOS PHP (8.1–8.6), Laravel & WordPress local dev stack.
+
+
+## Related Guides & Tools
+
+- [Laravel MailCatcher & Dump Server Config Guide](https://stratosapp.dev/docs/mail-and-dumps/) — Local SMTP catching on `127.0.0.1:1025` and Symfony VarDumper on port `9912` without Docker.
+- [Docker vs Native Apple Silicon Battery & Performance](https://stratosapp.dev/docs/docker-battery-and-performance/) — Benchmarks comparing Docker Desktop VM overhead against native Swift PHP-FPM on macOS.
+- [Laravel Herd Pro Lifetime Alternative (No Subscription)](https://stratosapp.dev/docs/laravel-herd-pro-alternative-no-subscription/) — Side-by-side comparison of native macOS PHP/Laravel environments.
+- [Stratos VS Code & Cursor Extension](https://marketplace.visualstudio.com/items?itemName=stratosapp.stratos-macos) — Official Visual Studio Marketplace companion extension for switching PHP versions, tailing logs, and managing local sites.
